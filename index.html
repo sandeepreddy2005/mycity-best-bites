@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My City's Best Bites</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>My City's Best Bites</h1>
+      <p class="tagline">Hidden gems and small-business bites — shared by locals.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="post-area card">
+      <h2>Post a Bite</h2>
+      <form id="postForm">
+        <div class="row">
+          <label>Title
+            <input type="text" id="title" required placeholder="e.g. The best butter chicken roll" />
+          </label>
+          <label>Place name
+            <input type="text" id="place" placeholder="e.g. Laxmi Roll Corner" />
+          </label>
+        </div>
+
+        <label>Tags (comma separated)
+          <input type="text" id="tags" placeholder="street food, budget, rainy-day" />
+        </label>
+
+        <label>Short story / recommendation
+          <textarea id="story" rows="4" placeholder="Why do you love it? Anything special to try?"></textarea>
+        </label>
+
+        <label>Photo (optional)
+          <input type="file" id="photo" accept="image/*" />
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" id="submitBtn">Share Bite</button>
+          <button type="button" id="clearBtn" class="muted">Clear Posts</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="feed-area">
+      <h2>Community Feed</h2>
+      <div id="feed"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Made with ❤️ for local food lovers.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
